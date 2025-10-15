@@ -6,3 +6,9 @@
 
 ---
 > -ici es la mejor carrera del mundo
+
+```python
+def HolaMundo():
+    print("HolaMundo")
+
+```
