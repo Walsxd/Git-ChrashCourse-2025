@@ -9,6 +9,6 @@
 
 ```python
 def HolaMundo():
-    print("HolaMundo")
+    return "HolaMundo"
 
 ```
